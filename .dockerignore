@@ -1,0 +1,5 @@
+.git
+.github
+tests
+*/tests
+node_modules
